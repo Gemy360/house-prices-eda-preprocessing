@@ -1,4 +1,4 @@
-# House Prices (Ames) — EDA & Model-Ready Preprocessing
+# House Prices  — EDA & Model-Ready Preprocessing
 
 A reproducible, leakage-safe pipeline that turns the raw Ames, Iowa housing data into a clean, fully numeric dataset that any regression model can consume.
 
@@ -20,7 +20,7 @@ A reproducible, leakage-safe pipeline that turns the raw Ames, Iowa housing data
 - **Redundant features** (|r| > 0.8): `GarageCars`–`GarageArea`, `YearBuilt`–`GarageYrBlt`, `GrLivArea`–`TotRmsAbvGrd`, `TotalBsmtSF`–`1stFlrSF`.
 - **In this dataset `NA` usually means "feature absent"** (no pool, no garage, no basement), not "unknown".
 
-  ## Visual highlights
+## Visual highlights
 
 **1. Skewed features** — `LotArea` (skew 12.2) is the extreme case, which motivates the transforms below.
 
