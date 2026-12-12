@@ -4,6 +4,8 @@ A reproducible, leakage-safe pipeline that turns the raw Ames, Iowa housing data
 
 **79 raw features → 237 model-ready columns · 0 missing values · every continuous feature below |skew| 0.75**
 
+**Run it on Kaggle:** [House Prices – EDA & Preprocessing notebook](https://www.kaggle.com/code/mogemy004/house-prices-eda-preprocessing))
+
 > The project stops at the point where a model would be plugged in. No model is trained here.
 
 ## Dataset
@@ -17,6 +19,20 @@ A reproducible, leakage-safe pipeline that turns the raw Ames, Iowa housing data
 - **Only 2 real outliers.** IQR rules flag many extreme values, but most are legitimate large/expensive homes. Ids 524 and 1299 (4,000+ sq ft, top quality, sold far below trend — partial sales) are the true anomalies.
 - **Redundant features** (|r| > 0.8): `GarageCars`–`GarageArea`, `YearBuilt`–`GarageYrBlt`, `GrLivArea`–`TotRmsAbvGrd`, `TotalBsmtSF`–`1stFlrSF`.
 - **In this dataset `NA` usually means "feature absent"** (no pool, no garage, no basement), not "unknown".
+
+  ## Visual highlights
+
+**1. Skewed features** — `LotArea` (skew 12.2) is the extreme case, which motivates the transforms below.
+
+![Feature distributions](images/distributions.png)
+
+**2. Outliers** — only two of the four 4,000+ sq ft houses are inconsistent with the price trend.
+
+![Outlier analysis](images/outliers.png)
+
+**3. Target transformation** — `log1p` brings `SalePrice` skew from 1.88 to 0.12.
+
+![SalePrice before and after log1p](images/target-log.png)
 
 ## Preprocessing pipeline
 
