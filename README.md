@@ -4,7 +4,7 @@ A reproducible, leakage-safe pipeline that turns the raw Ames, Iowa housing data
 
 **79 raw features → 237 model-ready columns · 0 missing values · every continuous feature below |skew| 0.75**
 
-**Run it on Kaggle:** [House Prices – EDA & Preprocessing notebook](https://www.kaggle.com/code/mogemy004/house-prices-eda-preprocessing))
+**Run it on Kaggle:** [House Prices – EDA & Preprocessing notebook](https://www.kaggle.com/code/mogemy004/house-prices-eda-preprocessing)
 
 > The project stops at the point where a model would be plugged in. No model is trained here.
 
